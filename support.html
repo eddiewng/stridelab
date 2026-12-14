@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StrideLab 技術支援與常見問題 / Support</title>
+  <style>
+    :root {
+      --accent: #FC4C02;
+      --bg: #0f1115;
+      --card: #181c23;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #272c36;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+    }
+    .brand { font-size: 1.25rem; font-weight: 800; text-decoration: none; color: var(--text); }
+    .brand span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 0.92rem; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 1.8rem; margin: 0 0 18px; }
+    .faq {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 22px; margin-bottom: 14px;
+    }
+    .faq h3 { margin: 0 0 6px; font-size: 1.05rem; color: #fff; }
+    .faq p { margin: 0; color: #d1d5db; font-size: 0.94rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Stride<span>Lab</span></a>
+      <nav>
+        <a href="index.html">首頁</a>
+        <a href="privacy.html">隱私權政策</a>
+        <a href="support.html">技術支援</a>
+      </nav>
+    </header>
+
+    <h1>技術支援與常見問題 / Support &amp; FAQ</h1>
+
+    <div class="faq">
+      <h3>1. 無法匯入 Apple Watch 跑步紀錄怎麼辦？</h3>
+      <p>請前往 iPhone「設定 &gt; 健康 &gt; 資料存取權與裝置 &gt; StrideLab」，確認「體能訓練」、「跑步距離」、「心率」與「體能訓練路線」皆已開啟讀取權限，再回到 StrideLab「裝備與設定」點擊「從 Apple 健康同步新跑步」。</p>
+    </div>
+
+    <div class="faq">
+      <h3>2. 沒有 Apple Watch 數據可以先體驗功能嗎？</h3>
+      <p>可以！在「總覽」空白畫面點擊「體驗示範」，或至「裝備與設定」開啟「示範模式」，即可載入內建 90 天台北模擬跑步、睡眠、HRV 與交叉訓練資料，且不會寫入或影響您真實的健康紀錄。</p>
+    </div>
+
+    <div class="faq">
+      <h3>3. 換新 iPhone 或重新安裝後如何恢復 Pro / 去廣告購買？</h3>
+      <p>請使用相同 Apple ID 登入 App Store，前往「裝備與設定 &gt; 會員方案與去除廣告」點擊「恢復購買紀錄」，或於付費牆底部點擊「恢復先前購買紀錄」。</p>
+    </div>
+
+    <div class="faq">
+      <h3>4. 如何管理或取消 StrideLab Pro 訂閱？</h3>
+      <p>開啟 iPhone「設定 &gt; 點擊上方 Apple 帳號 &gt; 訂閱項目 &gt; StrideLab」，即可隨時變更方案或取消續訂；亦可於 App 內「裝備與設定 &gt; 管理 Apple 訂閱」直接開啟管理頁面。</p>
+    </div>
+
+    <div class="faq">
+      <h3>5. 聯絡我們 / Contact Support</h3>
+      <p>若您遇到任何同步問題、數據計算疑問或功能建議，歡迎前往 <a href="https://github.com/eddiewng/stridelab/issues">StrideLab Support (GitHub Issues)</a> 回報問題或留言交流。</p>
+    </div>
+  </div>
+</body>
+</html>
