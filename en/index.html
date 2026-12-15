@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StrideLab — Running Analytics & Training Performance</title>
+  <style>
+    :root {
+      --accent: #FC4C02;
+      --bg: #0f1115;
+      --card: #181c23;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --border: #272c36;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    .brand { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .lang-switch { font-size: 0.85rem; padding: 0.25rem 0.65rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text); }
+    .lang-switch .current { color: var(--accent); font-weight: 700; }
+    h1 { font-size: 2.1rem; line-height: 1.25; margin-bottom: 1rem; }
+    .lead { color: var(--muted); font-size: 1.1rem; margin-bottom: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-bottom: 2.5rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+    .card h2 { font-size: 1.05rem; margin-bottom: 0.4rem; color: var(--accent); }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .cta-links { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">Stride<span>Lab</span></a>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
+        <span class="lang-switch"><a href="../index.html">繁體中文</a> | <span class="current">English</span></span>
+      </nav>
+    </header>
+
+    <h1>Turn Every Apple Watch Run into Actionable Training Insights</h1>
+    <p class="lead">
+      StrideLab syncs directly with Apple Health (HealthKit) and processes everything on-device: CTL/ATL/TSB training load, ACWR injury-risk guardrails, VDOT race predictions, Grade Adjusted Pace (GAP), and interactive route heatmaps — with your data staying securely on your iPhone.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Training Load & Readiness</h2>
+        <p>Track Banister TRIMP Fitness (CTL), Fatigue (ATL), Form (TSB), ACWR injury-risk ratios, and sleep-backed morning readiness scores.</p>
+      </div>
+      <div class="card">
+        <h2>VDOT & Heat-Adjusted Paces</h2>
+        <p>Estimate VO2max/VDOT race times from 5K to Marathon with personalized Easy, Tempo, Interval, and Heat-Adjusted pace guidance.</p>
+      </div>
+      <div class="card">
+        <h2>GPS Heatmaps & PR Leaderboards</h2>
+        <p>Visualize every GPS route on an interactive city heatmap, auto-match recurring route segments, and track personal records from 400m to Marathon.</p>
+      </div>
+      <div class="card">
+        <h2>On-Device Privacy First</h2>
+        <p>No StrideLab cloud servers or mandatory sign-up. Your health and workout history stays in your private on-device storage.</p>
+      </div>
+    </div>
+
+    <div class="cta-links">
+      <a class="btn btn-primary" href="support.html">Contact & Help Center</a>
+      <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+    </div>
+
+    <footer>
+      <p>© 2026 StrideLab. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

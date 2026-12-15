@@ -32,6 +32,12 @@
       color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 0.95rem; font-weight: 500;
     }
     nav a:hover { color: var(--text); }
+    .lang-switch {
+      display: inline-block; margin-left: 18px; font-size: 0.85rem;
+      padding: 3px 10px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted);
+    }
+    .lang-switch a { margin-left: 0; }
+    .lang-switch .current { color: var(--accent); font-weight: 700; }
     .hero { padding: 48px 0 32px; }
     .pill {
       display: inline-block; padding: 4px 12px; border-radius: 999px;
@@ -65,6 +71,7 @@
         <a href="index.html">首頁</a>
         <a href="privacy.html">隱私權政策</a>
         <a href="support.html">技術支援</a>
+        <span class="lang-switch"><span class="current">繁體中文</span> | <a href="en/index.html">English</a></span>
       </nav>
     </header>
 
